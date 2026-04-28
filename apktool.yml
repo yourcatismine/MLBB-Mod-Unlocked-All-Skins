@@ -1,0 +1,22 @@
+version: 3.0.2
+apkFileName: mod.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 19
+  targetSdkVersion: 34
+versionInfo:
+  versionCode: 1196410601
+  versionName: 21.9.64.10601
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- gif
+- jpg
+- androidsupportmultidexversion.txt
+- assets/Document/android/LoadResMgrHigh_xxh_and.unity3d
+- assets/Document/android/LoadResMgr_xxh_and.unity3d
+- git.properties
+- okhttp3/internal/publicsuffix/publicsuffixes.gz

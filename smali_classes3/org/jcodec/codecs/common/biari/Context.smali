@@ -1,0 +1,57 @@
+.class public Lorg/jcodec/codecs/common/biari/Context;
+.super Ljava/lang/Object;
+.source "Context.java"
+
+
+# instance fields
+.field private mps:I
+
+.field private stateIdx:I
+
+
+# direct methods
+.method public constructor <init>(II)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lorg/jcodec/codecs/common/biari/Context;->stateIdx:I
+
+    iput p2, p0, Lorg/jcodec/codecs/common/biari/Context;->mps:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getMps()I
+    .locals 1
+
+    iget v0, p0, Lorg/jcodec/codecs/common/biari/Context;->mps:I
+
+    return v0
+.end method
+
+.method public getState()I
+    .locals 1
+
+    iget v0, p0, Lorg/jcodec/codecs/common/biari/Context;->stateIdx:I
+
+    return v0
+.end method
+
+.method public setMps(I)V
+    .locals 0
+
+    iput p1, p0, Lorg/jcodec/codecs/common/biari/Context;->mps:I
+
+    return-void
+.end method
+
+.method public setState(I)V
+    .locals 0
+
+    iput p1, p0, Lorg/jcodec/codecs/common/biari/Context;->stateIdx:I
+
+    return-void
+.end method

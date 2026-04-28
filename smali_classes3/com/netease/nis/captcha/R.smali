@@ -1,0 +1,30 @@
+.class public final Lcom/netease/nis/captcha/R;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/netease/nis/captcha/R$attr;,
+        Lcom/netease/nis/captcha/R$bool;,
+        Lcom/netease/nis/captcha/R$color;,
+        Lcom/netease/nis/captcha/R$dimen;,
+        Lcom/netease/nis/captcha/R$drawable;,
+        Lcom/netease/nis/captcha/R$id;,
+        Lcom/netease/nis/captcha/R$integer;,
+        Lcom/netease/nis/captcha/R$layout;,
+        Lcom/netease/nis/captcha/R$string;,
+        Lcom/netease/nis/captcha/R$style;,
+        Lcom/netease/nis/captcha/R$styleable;
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="256.0dp" android:minHeight="256.0dp" android:updatePeriodMillis="0" android:initialLayout="@layout/promote_app_widget_large" android:resizeMode="horizontal|vertical" android:minResizeWidth="220.0dp" android:minResizeHeight="220.0dp" android:initialKeyguardLayout="@layout/promote_app_widget_large" android:widgetCategory="home_screen" android:previewLayout="@layout/promote_app_widget_large" android:maxResizeWidth="540.0dp" android:maxResizeHeight="540.0dp" android:targetCellWidth="4" android:targetCellHeight="4"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

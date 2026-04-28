@@ -1,0 +1,28 @@
+.class public abstract Lcom/bytedance/librarian/elf/c$d;
+.super Ljava/lang/Object;
+.source "Elf.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bytedance/librarian/elf/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "d"
+.end annotation
+
+
+# instance fields
+.field public info:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

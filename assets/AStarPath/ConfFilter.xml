@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root enable="1">
+	<version name="130">
+		<item resType="Art" resName="eudora_skill01.unity3d" filterVerList="131;132;130" isResVersion="0" />
+	</version>
+	<version name="131">
+		<item resType="UI" resName="Atlas_ItemIcon.unity3d" filterVerList="131;130;129" isResVersion="0" />
+	</version>
+</root>

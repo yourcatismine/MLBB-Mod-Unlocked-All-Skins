@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="23" android:compileSdkVersionCodename="6.0-2438415" android:installLocation="auto" package="com.mobile.legendz" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:maxSdkVersion="18" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="com.mobile.legendz_org.onepf.openiab.permission.BILLING"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.mobile.legendz_com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.NETWORK"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.mobile.legendz_com.google.android.c2dm.permission.RECEIVE"/>
+    <permission android:name="com.mobile.legendz.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.mobile.legendz.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="android.permission.BATTERY_STATS"/>
+    <uses-permission android:name="com.mobile.legendz_com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.mobile.legendz_com.adjust.preinstall.READ_PERMISSION"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="com.mobile.legendz_MediaStore.Images.Media.INTERNAL_CONTENT_URI"/>
+    <uses-permission android:name="com.mobile.legendz_MediaStore.Images.Media.EXTERNAL_CONTENT_URI"/>
+    <uses-permission android:name="com.mobile.legendz_com.cleanmaster.mguard.permission.MTK_MESSAGE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-feature android:glEsVersion="0x20000"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct" android:required="false"/>
+    <queries>
+        <package android:name="com.facebook.katana"/>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <package android:name="com.ss.android.ugc.trill"/>
+        <package android:name="com.zhiliaoapp.musically"/>
+    </queries>
+    <uses-feature android:name="android.hardware.wifi.direct" android:required="false"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="com.mobile.legendz_com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <permission android:name="com.mobile.legendz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.mobile.legendz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:debuggable="false" android:hardwareAccelerated="true" android:icon="@mipmap/app_icon" android:label="@string/app_name" android:name="iw.easoi.kjdxiqvtc.znlyvzmoqxxdlfxbuo" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:roundIcon="@mipmap/app_icon_round" android:supportsRtl="true" android:usesCleartextTraffic="true">
+        <meta-data android:name="android.max_aspect" android:value="2.5"/>
+        <meta-data android:name="android.min_aspect" android:value="1.0"/>
+        <meta-data android:name="android.notch_support" android:value="true"/>
+        <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="unityplayer.SkipPermissionsDialog" android:value="true"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name" android:launchMode="singleInstance" android:name="com.moba.unityplugin.MobaGameMainActivityWithExtractor" android:screenOrientation="sensorLandscape" android:theme="@style/UnityThemeSelector">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="mobilelegends"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="play.mobilelegends.com" android:path="/landing/" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="applink.mobilelegends.com" android:scheme="https"/>
+            </intent-filter>
+            <meta-data android:name="android.notch_support" android:value="true"/>
+        </activity>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_1" android:label="@string/app_name" android:name="com.moba.unityplugin.MobaGameMainActivityWithExtractor1" android:roundIcon="@mipmap/app_icon_round_1" android:targetActivity="com.moba.unityplugin.MobaGameMainActivityWithExtractor">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="mobilelegends"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="play.mobilelegends.com" android:path="/landing/" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="applink.mobilelegends.com" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="applink.moba5v5.com" android:scheme="https"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name" android:launchMode="singleInstance" android:name="com.moba.unityplugin.MobaGameMainActivityWithExtractor" android:screenOrientation="sensorLandscape" android:targetActivity="com.moba.unityplugin.MobaGameMainActivityWithExtractor" android:theme="@style/UnityThemeSelector">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="mobilelegends"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="play.mobilelegends.com" android:path="/landing/" android:scheme="https"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="applink.mobilelegends.com" android:scheme="https"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:excludeFromRecents="true" android:label="@string/app_name" android:launchMode="singleInstance" android:name="com.moba.unityplugin.MobaGameMainActivityTransparent" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:hardwareAccelerated="false" android:launchMode="singleTask" android:name="com.moba.unityplugin.MobaGameUnityActivity" android:process=":UnityKillsMe" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:theme="@style/UnityThemeSelector">
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true"/>
+            <meta-data android:name="unityplayer.ForwardNativeEventsToDalvik" android:value="false"/>
+        </activity>
+        <receiver android:exported="true" android:name="com.moba.unityplugin.ReferrerReceiver" android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.adjust.sdk.AdjustPreinstallReferrerReceiver">
+            <intent-filter>
+                <action android:name="com.attribution.SYSTEM_INSTALLER_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.moba.unityplugin.PushNotifacationAlarmReceiver">
+            <intent-filter>
+                <category android:name="com.mobile.legends"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.moba.unityplugin.PushNotifacationJobReceiver">
+            <intent-filter>
+                <category android:name="com.mobile.legends"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="PushNotifacationReceiver" android:value="com.moba.unityplugin.PushNotifacationAlarmReceiver"/>
+        <meta-data android:name="PushNotifacationJobReceiver" android:value="com.moba.unityplugin.PushNotifacationJobReceiver"/>
+        <service android:name="com.moba.unityplugin.PushNotifacationAlarmService" android:process=":UnityKillsMe"/>
+        <service android:exported="false" android:name="com.moba.unityplugin.PushNotifacationJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":UnityKillsMe"/>
+        <receiver android:exported="false" android:name="com.moba.unityplugin.NotificationClickReceiver">
+            <intent-filter>
+                <action android:name="notification_cancelled"/>
+                <action android:name="notification_clicked"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.moba.unityplugin.NetworkStateReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.mobile.legendz.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationName" android:value="@string/app_name"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="true" android:label="@string/app_name" android:multiprocess="true" android:name="com.facebook.FacebookActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="fb1591956834435357"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.mobile.legends" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.mobile.legendz_com.facebook.app.FacebookContentProvider1591956834435357" android:exported="true" android:name="com.facebook.FacebookContentProvider" android:process=":UnityKillsMe"/>
+        <activity android:label="ServiceActivity" android:multiprocess="true" android:name="com.vk.sdk.VKServiceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.moba.unityplugin.StreamService" android:process=":UnityKillsMe"/>
+        <meta-data android:name="io.fabric.ApiKey" android:value="979337950b4038597cb193219f564569949f7e1e"/>
+        <service android:exported="true" android:label="@string/app_name" android:multiprocess="true" android:name="com.moba.unityplugin.MyVideoWallpaperService" android:permission="android.permission.BIND_WALLPAPER">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/video_wallpaper"/>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver" android:process=":UnityKillsMe"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService" android:process=":UnityKillsMe"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":UnityKillsMe"/>
+        <provider android:authorities="com.mobile.legendz.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider" android:process=":UnityKillsMe"/>
+        <service android:directBootAware="true" android:exported="true" android:name="com.moba.unityplugin.MyFirebaseMessagingService" android:process=":UnityKillsMe">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" android:process=":UnityKillsMe">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:process=":UnityKillsMe" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":UnityKillsMe"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" android:process=":UnityKillsMe"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/not"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="@string/notification_channelid"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:multiprocess="true" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:multiprocess="true" android:name="com.onevcat.uniwebview.UniWebViewFileChooserActivity"/>
+        <meta-data android:name="com.google.android.gms.nearby.connection.SERVICE_ID" android:value=""/>
+        <meta-data android:name="com.google.android.gms.games.APP_ID" android:value="@string/google_games_app_id"/>
+        <meta-data android:name="com.google.android.gms.games.unityVersion" android:value=" 0.9.34"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:name="com.google.games.bridge.NativeBridgeActivity" android:theme="@style/UnityThemeSelector"/>
+        <service android:exported="false" android:name="com.bytedance.hades.downloader.impl.notification.NotificationService" android:process=":UnityKillsMe"/>
+        <service android:exported="false" android:name="com.bytedance.hades.downloader.impl.service.DownloadService" android:process=":UnityKillsMe"/>
+        <meta-data android:name="unity.splash-mode" android:value="0"/>
+        <meta-data android:name="unity.splash-enable" android:value="true"/>
+        <meta-data android:name="unity.allow-resizable-window" android:value="false"/>
+        <meta-data android:name="unity.build-id" android:value="b1a3902f-e272-449d-ba23-fa183835ffa5"/>
+        <meta-data android:name="__gsdk_manifest_component__crash__api__isolate" android:value="name=isolate\ngroup=com.bytedance.ttgame\nartifact=gsdk__module__crash_isolate__api__i18n__release\nversion=4.0.12\nregion=i18n\npluginVersion=12.4\ncomponent=crash"/>
+        <meta-data android:name="__gsdk_manifest_component__crash__impl__isolate" android:value="name=isolate\ngroup=com.bytedance.ttgame\nartifact=gsdk__module__crash_isolate__impl__i18n__release\nversion=4.8.41\nregion=i18n\npluginVersion=12.4\ncomponent=crash"/>
+        <meta-data android:name="__gsdk_manifest_component__crash__impl__sdkmonitor" android:value="name=sdkmonitor\ngroup=com.bytedance.ttgame\nartifact=gsdk__module__crash_sdkmonitor__impl__i18n__release\nversion=4.8.15\nregion=i18n\npluginVersion=12.4\ncomponent=crash"/>
+        <meta-data android:name="com.transsion.tms.sdk.AUTH_CODE" android:value="02FC4F1A743B53DBDDA167CD80602735"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.moba.unityplugin.MobaGameRestartActivity" android:process=":restart" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:name="com.moba.unityplugin.NativeVideoPlayerActivity" android:process=":UnityKillsMe" android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <provider android:authorities="com.mobile.legendz.AppInitProvider" android:initOrder="101" android:name="com.moba.unityplugin.AppInitProvider"/>
+        <provider android:authorities="com.mobile.legendz.UnityInitProvider" android:initOrder="102" android:name="com.moba.unityplugin.UnityInitProvider" android:process=":UnityKillsMe"/>
+        <provider android:authorities="com.mobile.legendz.contextprovider" android:enabled="false" android:exported="true" android:multiprocess="true" android:name="com.bytedance.ttgame.perfsight.core.ContextProvider"/>
+        <meta-data android:name="raiders_station_process_callback" android:value="com.muf.sdk.gsdk.GSDKProcCall"/>
+        <meta-data android:name="gsdk_replay_edit_process_callback" android:value="com.muf.sdk.gsdk.GSDKProcCall"/>
+        <meta-data android:name="gsdk_webview_isolate_process_callback" android:value="com.muf.sdk.gsdk.GSDKProcCall"/>
+        <activity android:multiprocess="true" android:name="com.vk.api.sdk.ui.VKWebViewAuthActivity" android:process=":UnityKillsMe" android:theme="@style/VK.Transparent"/>
+        <activity android:multiprocess="true" android:name="com.vk.api.sdk.ui.VKCaptchaActivity" android:process=":UnityKillsMe" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:multiprocess="true" android:name="com.vk.api.sdk.ui.VKConfirmationActivity" android:process=":UnityKillsMe" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:name="com.facebook.CustomTabMainActivity" android:process=":UnityKillsMe"/>
+        <meta-data android:name="__gsdk_manifest_library__glog_lib" android:value="name=glog_lib\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__glog_lib__i18n__release\nversion=1.0.4\nregion=i18n\npluginVersion=12.4-rc2"/>
+        <provider android:authorities="com.mobile.legendz.apm" android:exported="false" android:name="com.bytedance.apm.battery.dao.MonitorContentProvider"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="net.aihelp.ui.HostActivity" android:process=":UnityKillsMe" android:screenOrientation="behind" android:taskAffinity="" android:theme="@style/aihelp_theme"/>
+        <activity android:name="com.ss.android.deviceregister.AActivity"/>
+        <activity android:exported="false" android:name="com.moba.sdk.captcha.CaptchaActivity" android:process=":captcha" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:name="com.moba.sdk.captcha.CaptchaService" android:process=":captcha"/>
+        <service android:exported="true" android:name="com.moba.wifip2p.TransferServer" android:process=":p2pFileServer"/>
+        <service android:exported="true" android:name="com.moba.wifip2p.TransferClient" android:process=":p2pFileClient"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService" android:process=":UnityKillsMe">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:multiprocess="false" android:name="com.moba.unityplugin.MemoryReduer"/>
+        <receiver android:exported="false" android:name="com.moba.unityplugin.AppIconSwitcher$AppIconSwitcherBroadcastReceiver" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="com.mobile.legends.aisbr"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.moba.unityplugin.AppIconSwitcher$AppIconSwitcherTearDownBroadcastReceiver" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="com.mobile.legends.aistdbr"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:launchMode="singleTask" android:name="com.onevcat.uniwebview.MultiProcessWebViewActivity" android:process=":mlwebview" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:theme="@style/UnityThemeSelector"/>
+        <provider android:authorities="com.mobile.legendz.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider" android:process=":UnityKillsMe"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="true" android:multiprocess="true" android:name="com.muf.sdk.tiktok.TikTokEntryActivity" android:process=":UnityKillsMe" android:screenOrientation="sensorLandscape">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="ttoauthresponse" android:scheme="mobilelegendstt"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="__gsdk_manifest_library__api_monitor" android:value="name=api_monitor\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__api_monitor__common__release\nversion=1.0.4\nregion=cn\npluginVersion=12.2-rc6"/>
+        <meta-data android:name="__gsdk_manifest_library__boot_manager" android:value="name=boot_manager\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__boot_manager__common__release\nversion=1.0.13\nregion=i18n\npluginVersion=12.2-rc7"/>
+        <meta-data android:name="__gsdk_manifest_library__module_manager" android:value="name=module_manager\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__module_manager__common__release\nversion=2.0.7\nregion=common\npluginVersion=12.0-rc13"/>
+        <meta-data android:name="__gsdk_manifest_library__api_common" android:value="name=api_common\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__api_common__common__release\nversion=1.2.1\nregion=cn\npluginVersion=12.2-rc6"/>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="__gsdk_manifest_library__glog_api" android:value="name=glog_api\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__glog_api__common__release\nversion=1.0.1\nregion=common\npluginVersion=12.1-rc3"/>
+        <provider android:authorities="com.mobile.legendz.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="__gsdk_manifest_library__boot_manager_api" android:value="name=boot_manager_api\ngroup=com.bytedance.ttgame\nartifact=gsdk__library__boot_manager_api__common__release\nversion=1.0.4\nregion=i18n\npluginVersion=12.2-rc7"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <property android:name="android.adservices.AD_SERVICES_CONFIG" android:resource="@xml/ga_ad_services_config"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
+            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="20202"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
+        <provider android:authorities="com.mobile.legendz.lifecycle-process" android:exported="false" android:multiprocess="true" android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.moba.widget.widget.PromoteAppWidget" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/promote_app_widget_info"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.moba.widget.widget.PromoteAppWidgetSmall" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/promote_app_widget_info_small"/>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.moba.widget.widget.PromoteAppWidgetLarge" android:process=":UnityKillsMe">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/promote_app_widget_info_large"/>
+        </receiver>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <service android:enabled="true" android:exported="false" android:name="com.android.support.Launcher" android:process=":UnityKillsMe"/>
+    </application>
+</manifest>

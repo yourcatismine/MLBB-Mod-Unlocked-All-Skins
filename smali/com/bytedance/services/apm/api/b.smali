@@ -1,0 +1,350 @@
+.class public Lcom/bytedance/services/apm/api/b;
+.super Ljava/lang/Object;
+.source "EnsureManager.java"
+
+
+# static fields
+.field private static a:Lcom/bytedance/services/apm/api/IEnsure;
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static ensureFalse(Z)Z
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureFalse(Z)Z
+
+    return p0
+.end method
+
+.method public static ensureFalse(ZLjava/lang/String;)Z
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0, p1}, Lcom/bytedance/services/apm/api/IEnsure;->ensureFalse(ZLjava/lang/String;)Z
+
+    return p0
+.end method
+
+.method public static ensureFalse(ZLjava/lang/String;Ljava/util/Map;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(Z",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)Z"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0, p1, p2}, Lcom/bytedance/services/apm/api/IEnsure;->ensureFalse(ZLjava/lang/String;Ljava/util/Map;)Z
+
+    return p0
+.end method
+
+.method public static ensureNotEmpty(Ljava/util/Collection;)Z
+    .locals 2
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    sget-object v1, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v1, :cond_1
+
+    return v0
+
+    :cond_1
+    invoke-interface {v1, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotEmpty(Ljava/util/Collection;)Z
+
+    return v0
+.end method
+
+.method public static ensureNotNull(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-eqz p0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    sget-object v1, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v1, :cond_1
+
+    return v0
+
+    :cond_1
+    invoke-interface {v1, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotNull(Ljava/lang/Object;)Z
+
+    return v0
+.end method
+
+.method public static ensureNotNull(Ljava/lang/Object;Ljava/lang/String;)Z
+    .locals 2
+
+    if-eqz p0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    sget-object v1, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v1, :cond_1
+
+    return v0
+
+    :cond_1
+    invoke-interface {v1, p0, p1}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotNull(Ljava/lang/Object;Ljava/lang/String;)Z
+
+    return v0
+.end method
+
+.method public static ensureNotReachHere()V
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere()V
+
+    return-void
+.end method
+
+.method public static ensureNotReachHere(Ljava/lang/String;)V
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static ensureNotReachHere(Ljava/lang/String;Ljava/util/Map;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0, p0, p1}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere(Ljava/lang/String;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public static ensureNotReachHere(Ljava/lang/Throwable;)V
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public static ensureNotReachHere(Ljava/lang/Throwable;Ljava/lang/String;)V
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0, p0, p1}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere(Ljava/lang/Throwable;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static ensureNotReachHere(Ljava/lang/Throwable;Ljava/lang/String;Ljava/util/Map;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Throwable;",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {v0, p0, p1, p2}, Lcom/bytedance/services/apm/api/IEnsure;->ensureNotReachHere(Ljava/lang/Throwable;Ljava/lang/String;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public static ensureTrue(Z)Z
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0}, Lcom/bytedance/services/apm/api/IEnsure;->ensureTrue(Z)Z
+
+    return p0
+.end method
+
+.method public static ensureTrue(ZLjava/lang/String;)Z
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0, p1}, Lcom/bytedance/services/apm/api/IEnsure;->ensureTrue(ZLjava/lang/String;)Z
+
+    return p0
+.end method
+
+.method public static ensureTrue(ZLjava/lang/String;Ljava/util/Map;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(Z",
+            "Ljava/lang/String;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)Z"
+        }
+    .end annotation
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez v0, :cond_0
+
+    return p0
+
+    :cond_0
+    invoke-interface {v0, p0, p1, p2}, Lcom/bytedance/services/apm/api/IEnsure;->ensureTrue(ZLjava/lang/String;Ljava/util/Map;)Z
+
+    return p0
+.end method
+
+.method public static getEnsureImpl()Lcom/bytedance/services/apm/api/IEnsure;
+    .locals 1
+
+    sget-object v0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    return-object v0
+.end method
+
+.method public static reportLogEException(ILjava/lang/Throwable;Ljava/lang/String;Z)V
+    .locals 0
+
+    sget-object p3, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    if-nez p3, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-interface {p3, p0, p1, p2}, Lcom/bytedance/services/apm/api/IEnsure;->reportLogException(ILjava/lang/Throwable;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static setEnsureImpl(Lcom/bytedance/services/apm/api/IEnsure;)V
+    .locals 0
+
+    sput-object p0, Lcom/bytedance/services/apm/api/b;->a:Lcom/bytedance/services/apm/api/IEnsure;
+
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/avatarIV" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginBottom="6.0dp" android:scaleType="centerCrop" />
+        <TextView android:textSize="16.0sp" android:textColor="@android:color/white" android:id="@id/nameTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" />
+        <Button android:textColor="@color/colorPrimary" android:layout_gravity="center" android:id="@id/logoutBtn" android:background="@android:color/white" android:layout_width="100.0dp" android:layout_height="40.0dp" android:layout_marginBottom="16.0dp" android:text="@string/logout" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/friendsRV" android:layout_width="match_parent" android:layout_height="150.0dp" android:layout_marginBottom="16.0dp" />
+        <EditText android:textSize="16.0sp" android:textColor="@android:color/white" android:textColorHint="@android:color/darker_gray" android:id="@id/messageET" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:hint="@string/message_hint" />
+        <Button android:textColor="@color/colorPrimary" android:layout_gravity="center" android:id="@id/shareBtn" android:background="@android:color/white" android:layout_width="100.0dp" android:layout_height="40.0dp" android:text="@string/share_to_wall" />
+    </LinearLayout>
+</ScrollView>

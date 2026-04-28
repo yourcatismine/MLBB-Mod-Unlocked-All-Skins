@@ -1,0 +1,12 @@
+{
+  "region": "i18n",
+  "suite_version": "3.14.2.9-rc61",
+  "gsdk_app_id": "6571",
+  "components": [
+    {
+      "name": "crash",
+      "version": "3.14.2.9-rc8",
+      "abilities": "CrashIsolate"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+.class public Lorg/jcodec/containers/mxf/MXFConst$KLVFill;
+.super Lorg/jcodec/containers/mxf/model/MXFMetadata;
+.source "MXFConst.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/jcodec/containers/mxf/MXFConst;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "KLVFill"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lorg/jcodec/containers/mxf/model/UL;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lorg/jcodec/containers/mxf/model/MXFMetadata;-><init>(Lorg/jcodec/containers/mxf/model/UL;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public readBuf(Ljava/nio/ByteBuffer;)V
+    .locals 0
+
+    return-void
+.end method

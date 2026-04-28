@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yd_tip_close">close</string>
+    <string name="yd_tip_init_timeout">Initialization timeout, please retry</string>
+    <string name="yd_tip_load_failed">Failed to load, click to retry</string>
+    <string name="yd_tip_loading">Intelligent detection</string>
+    <string name="yd_tip_no_network">The network is abnormal, please check the network and try again</string>
+    <string name="yd_tip_validate_timeout">Validate timeout,please retry</string>
+</resources>

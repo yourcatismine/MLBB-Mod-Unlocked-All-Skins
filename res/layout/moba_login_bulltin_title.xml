@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="182.0dp" android:layout_height="@dimen/moba_common_bulltin_title_bg_size" android:src="@drawable/moba_popup_announcementtitle" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/moba_common_bulltin_title_size" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/bulltin_content_title_text" android:layout_width="match_parent" android:layout_height="@dimen/moba_common_bulltin_title_bg_size" android:layout_marginStart="12.0dp" />
+</FrameLayout>

@@ -1,0 +1,43 @@
+.class public Lcom/ss/bytertc/engine/type/WarningCode;
+.super Ljava/lang/Object;
+.source "WarningCode.java"
+
+
+# static fields
+.field public static final WARNING_CODE_GET_ROOM_FAILED:I = -0x7d0
+
+.field public static final WARNING_CODE_INVALID_EXPECT_MEDIA_SERVER_ADDRESS:I = -0x7d7
+
+.field public static final WARNING_CODE_INVOKE_ERROR:I = -0x7d5
+
+.field public static final WARNING_CODE_JOIN_ROOM_FAILED:I = -0x7d1
+
+.field public static final WARNING_CODE_PUBLISH_STREAM_FAILED:I = -0x7d2
+
+.field public static final WARNING_CODE_PUBLISH_STREAM_FORBIDEN:I = -0x7d9
+
+.field public static final WARNING_CODE_RECEIVE_USER_NOTIFY_STOP:I = -0x7dd
+
+.field public static final WARNING_CODE_SEND_CUSTOM_MESSAGE:I = -0x7db
+
+.field public static final WARNING_CODE_SET_SCREEN_AUDIO_SOURCE_TYPE_FAILED:I = -0x1391
+
+.field public static final WARNING_CODE_SET_SCREEN_STREAM_INDEX_FAILED:I = -0x1392
+
+.field public static final WARNING_CODE_SET_SCREEN_STREAM_INVALID_VOICE_PITCH:I = -0x1393
+
+.field public static final WARNING_CODE_SUBSCRIBE_STREAM_FAILED404:I = -0x7d3
+
+.field public static final WARNING_CODE_SUBSCRIBE_STREAM_FAILED5XX:I = -0x7d4
+
+.field public static final WARNING_CODE_SUBSCRIBE_STREAM_FORBIDEN:I = -0x7da
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

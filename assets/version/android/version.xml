@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root version="1.9.64.1060.1" logip="169.57.143.242" logport="9992" loginip="login.ml.youngjoygame.com" loginport="30021" reportip="report.ml.youngjoygame.com" reportport="30071" channel="and_catappult" adjust="prod"
+reportip_agent="login.dev.ml.youngjoygame.com" get_version_url="https://loginclientversion.ml.youngjoygame.com:30022"/>

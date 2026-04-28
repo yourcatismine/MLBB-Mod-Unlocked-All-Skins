@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="btn_text_cancel">રદ કરો</string>
+    <string name="btn_text_continue">ચાલુ રાખો</string>
+    <string name="btn_text_message">નેટવર્કની સમસ્યા, કૃપા કરી ફરી પ્રયાસ કરો.</string>
+    <string name="btn_text_retry">ફરી લોડ કરો</string>
+    <string name="btn_text_title">ચેતવણી</string>
+</resources>

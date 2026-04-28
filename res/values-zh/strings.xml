@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="SpaceTips">空间不足。请清理空间后重新启动游戏！</string>
+    <string name="SpaceTipsNew">空间不足，正在尝试清理。</string>
+    <string name="action_settings">Settings</string>
+    <string name="button_ok">OK</string>
+    <string name="loading">正在解压资源（此过程不消耗流量）</string>
+    <string name="loading_up">请耐心等待，后续启动速度提升60%</string>
+    <string name="loading_up2">首次解压资源耗时较长</string>
+    <string name="percent">40%</string>
+    <string name="resource_unpack_finished_push">新版本资源已经解压完成，赶紧进入游戏吧！>>></string>
+</resources>

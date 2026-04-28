@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/webview_toolbar" android:background="#ff343434" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:gravity="center" android:id="@id/webview_back" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/webview_back" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+    <ImageButton android:gravity="center" android:id="@id/webview_goahead" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/webview_goahead" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+    <ImageButton android:gravity="center" android:id="@id/webview_refresh" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/webview_refresh" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+    <ImageButton android:gravity="center" android:id="@id/webview_close" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/webview_close" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+</LinearLayout>
